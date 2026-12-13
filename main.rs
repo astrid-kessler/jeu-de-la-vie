@@ -11,7 +11,7 @@ fn main() {
     println!("État initial :");
     afficher_grille(&grille);
 
-    for b in 1..=100 {
+    for b in 1..=30 {
         grille = ap(&grille);
         println!("Étape {} :", b);
         afficher_grille(&grille);}
